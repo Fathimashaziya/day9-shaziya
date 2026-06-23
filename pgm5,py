@@ -1,0 +1,24 @@
+import streamlit as st
+
+st.title("Document Q&A")
+
+st.write(
+    "Upload a text file and ask questions about it."
+)
+
+uploaded_file = st.file_uploader(
+    "Upload a .txt file",
+    type=["txt"]
+)
+
+if uploaded_file:
+
+    st.success(
+        f"Uploaded: {uploaded_file.name}"
+    )
+
+else:
+
+    st.info(
+        "Upload a document to get started."
+    )
